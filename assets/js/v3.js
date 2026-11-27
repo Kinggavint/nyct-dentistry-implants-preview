@@ -108,9 +108,9 @@
 
   function initHeader() {
     var brand = $('.site-header .brand');
-    if (brand && !ES) brand.setAttribute('href', LROOT + 'index.html');
+    if (brand && !ES) brand.setAttribute('href', '/');
     var fbrand = $('.site-footer .footer-brand');
-    if (fbrand && !ES) fbrand.setAttribute('href', LROOT + 'index.html');
+    if (fbrand && !ES) fbrand.setAttribute('href', '/');
     initMenuLang();
     if (!svcLink) return;
 
