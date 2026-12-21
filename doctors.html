@@ -103,8 +103,8 @@
 }
   </script>
   <style>
-    /* 2026 team dinner photos from Dr. Kwon (Dec 11, 2026): two 4:3 photos side by side, shown uncropped */
-    body.page-v3 .v3x-team-2026 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: var(--v3-max); margin: 24px auto 0; }
+    /* 2026 team dinner photos from Dr. Kwon (Dec 11, 2026): two 4:3 photos side by side, shown uncropped, in place of the older team dinner photo (Dr. Kwon, Dec 21, 2026) */
+    body.page-v3 .v3x-team-2026 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: var(--v3-max); margin: clamp(36px, 4vw, 52px) auto 0; }
     body.page-v3 .v3x-team-2026 figure { margin: 0; padding: 10px; border-radius: var(--v3-radius); background: #fff; box-shadow: var(--v3-card-shadow); box-sizing: border-box; }
     body.page-v3 .v3x-team-2026 img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: calc(var(--v3-radius) - 8px); background: #e9eaed; }
     body.page-v3 .v3x-team-2026 figcaption { padding: 14px 8px 6px; font: 500 15px/1.4 var(--v3-font); color: var(--v3-ink-2); text-align: center; }
@@ -201,10 +201,6 @@
         <h2>From the front desk to the chair.</h2>
         <p>Down-to-earth hospitality is part of the care across our Mount Kisco, Kent, and Stamford offices.</p>
       </div>
-      <figure class="v3x-team-photo" data-reveal>
-        <img src="assets/img/team-dinner.webp" alt="The practice team together at a team dinner" loading="lazy" width="1231" height="1400">
-        <figcaption>The team, off the clock.</figcaption>
-      </figure>
       <div class="v3x-team-2026">
         <figure data-reveal>
           <img src="assets/img/team-dinner-kent-2026.webp" alt="NY/CT Dentistry &amp; Implants Kent, CT dental team dinner in 2026" loading="lazy" width="1448" height="1086">
